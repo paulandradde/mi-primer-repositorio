@@ -1,0 +1,1 @@
+Hola, me llamo Paula. Estoy aprendiendo Git. Este es mi primer repositorio. Guarda el archivo.
